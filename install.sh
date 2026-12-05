@@ -13,13 +13,13 @@ die() { printf '[-] %s\n' "$*" >&2; exit 1; }
 case "$(uname -m)" in
   x86_64|amd64)
     ARCH=amd64
-    BINARY_URL="https://raw.githubusercontent.com/basumobai/MXnode-amd64/fa173152520e0fcaf6fcf6260d73d61c5d78ff8d/proxy-node"
-    BINARY_SHA256="624b44e5c5eb966d32c1e16c04b562ca5b6b191d87d69a0e6a767b0afd3f128b"
+    BINARY_URL="https://raw.githubusercontent.com/basumobai/MXnode-amd64/68690c876cd85fffee7b78e740a4e5f348b5e203/proxy-node"
+    BINARY_SHA256="f234551583bd56e84f874997252885eb16282fec739fc6bb21f161a00bee42b0"
     ;;
   aarch64|arm64)
     ARCH=arm64
-    BINARY_URL="https://raw.githubusercontent.com/basumobai/moudu-X-used/4bfaaa673aa321a8c2f5bdf5555942df0846b350/proxy-node"
-    BINARY_SHA256="b94524ad69becfe20739d9b8fd58ccc9d57ec0fff8f1b94f9cd1b410c9e60ea3"
+    BINARY_URL="https://raw.githubusercontent.com/basumobai/moudu-X-used/e38e3eed8a5020a0ef383356aee626af315e66e7/proxy-node"
+    BINARY_SHA256="3f72405e101d9c1b288fdac76771cfdfde72934624a10507e86a4012db65cad6"
     ;;
   *) die "不支持的 CPU 架构: $(uname -m)；当前提供 AMD64 和 ARM64" ;;
 esac
